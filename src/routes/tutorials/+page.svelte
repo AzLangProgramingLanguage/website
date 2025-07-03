@@ -19,3 +19,8 @@
 		</div>
 	</div>
 </div>
+
+<svelte:head>
+	<title>Dərslər - AzLang</title>
+	<meta name="description" content="AzLang dilinin video dərsləri" />
+</svelte:head>

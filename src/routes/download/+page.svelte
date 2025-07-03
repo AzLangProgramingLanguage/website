@@ -119,3 +119,11 @@
 		</div>
 	</div>
 </div>
+
+<svelte:head>
+	<title>Yüklə - AzLang</title>
+	<meta
+		name="description"
+		content="AzLang dilinin quraşdırılması üçün AzLangWindows.tar.zst faylını yükləyin"
+	/>
+</svelte:head>

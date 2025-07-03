@@ -19,3 +19,8 @@
 		</div>
 	</div>
 </div>
+
+<svelte:head>
+	<title>Sənədlər - AzLang</title>
+	<meta name="description" content="AzLang dilinin sənədləri və API referansları" />
+</svelte:head>

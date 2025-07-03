@@ -55,3 +55,11 @@
 		{/await}
 	</main>
 </div>
+
+<svelte:head>
+	<title>Bloglar - AzLang</title>
+	<meta
+		name="description"
+		content="AzLang dilinin yenilikləri, dəyişiklikləri, gələcək planları və Azərbaycan dilində proqramlaşdırma ilə əlaqəli son xəbərlər"
+	/>
+</svelte:head>
