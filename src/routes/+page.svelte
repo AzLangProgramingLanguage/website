@@ -1,0 +1,18 @@
+<script>
+	import Hero from '../components/Hero.svelte';
+	import Features from '../components/Features.svelte';
+	import CodeExample from '../components/CodeExample.svelte';
+	import Footer from '../components/Footer.svelte';
+</script>
+
+<div class="min-h-screen bg-gradient-to-br from-red-50 via-white to-green-50">
+	<Hero />
+	<Features />
+	<CodeExample />
+	<Footer />
+</div>
+
+<svelte:head>
+	<title>AzLang</title>
+	<meta name="description" content="Azərbaycan dilində yaradılmış müasir proqramlaşdırma dili" />
+</svelte:head>
