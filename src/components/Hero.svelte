@@ -45,26 +45,30 @@
 		</div>
 
 		<div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
-			<button
+			<a
+				href="/download"
 				class="flex transform cursor-pointer items-center rounded-md bg-gradient-to-r from-red-600 to-red-500 px-8 py-2 text-lg font-semibold text-white shadow-lg transition-all duration-300 hover:scale-105 hover:from-red-700 hover:to-red-600 hover:shadow-xl"
 			>
 				<Download class="mr-2 h-5 w-5" />
 				Yüklə
-			</button>
+			</a>
 
-			<button
+			<a
+				target="_blank"
+				href="https://github.com/Prestgg1/AzLang"
 				class="flex transform cursor-pointer items-center rounded-md border-2 border-green-500 px-8 py-2 text-lg font-semibold text-green-600 shadow-lg transition-all duration-300 hover:scale-105 hover:bg-green-50 hover:shadow-xl"
 			>
 				<Github class="mr-2 h-5 w-5" />
 				GitHub
-			</button>
+			</a>
 
-			<button
+			<a
+				href="/docs"
 				class="flex cursor-pointer items-center rounded-md px-8 py-2 text-lg font-semibold text-gray-600 transition-all duration-300 hover:bg-gray-200 hover:text-gray-800"
 			>
 				<Star class="mr-2 h-5 w-5" />
 				Sənədlər
-			</button>
+			</a>
 		</div>
 
 		<div class="mt-16 grid grid-cols-1 gap-8 md:grid-cols-3">

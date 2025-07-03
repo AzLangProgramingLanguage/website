@@ -1,11 +1,12 @@
 <script lang="ts">
+	import { tarixFormatla } from '$lib';
 	import Navbar from '../../../components/Navbar.svelte';
 	import type { PageData } from './$types';
 
 	export let data: PageData;
 
 	const blog = data.data;
-	const publishDate = '5 İyun 2025';
+	const publishDate = tarixFormatla(blog[0].createdAt);
 	const author = 'AzLang Development Team';
 </script>
 
