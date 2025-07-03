@@ -81,3 +81,8 @@
 		</article>
 	</main>
 </div>
+
+<svelte:head>
+	<title>{blog[0].title}</title>
+	<meta name="description" content={blog[0].description} />
+</svelte:head>
