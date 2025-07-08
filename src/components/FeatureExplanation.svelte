@@ -10,7 +10,7 @@
 	// In Svelte, you can define these as regular functions and call them in the markup.
 	// Svelte's reactivity will ensure they re-run when `activeTab` or `example` changes.
 	function getFeatureHighlights() {
-		if (activeTab === 'async') {
+		if (activeTab === 'enum') {
 			return `
           <div class="space-y-4">
             <div class="flex items-start gap-3">
@@ -72,7 +72,7 @@
 
 	function getResultText() {
 		switch (activeTab) {
-			case 'async':
+			case 'enum':
 				return 'API məlumatları uğurla yükləndi';
 			case 'types':
 				return 'Hesablama: 42';
@@ -85,7 +85,7 @@
 
 	function getEmoji() {
 		switch (activeTab) {
-			case 'async':
+			case 'enum':
 				return '🚀';
 			case 'types':
 				return '🔒';

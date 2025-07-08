@@ -6,7 +6,7 @@
 </script>
 
 <header
-	class="sticky top-0 z-50 border-b border-gray-200/50 bg-white/80 shadow-sm backdrop-blur-md"
+	class="sticky top-0 z-[60] border-b border-gray-200/50 bg-white/80 shadow-sm backdrop-blur-md"
 >
 	<div class="mx-auto max-w-7xl px-6 py-4">
 		<div class="flex items-center justify-between">
