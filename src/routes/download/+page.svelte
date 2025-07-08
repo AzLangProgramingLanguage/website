@@ -17,14 +17,14 @@
 
 			<div class="text-center">
 				<a
-					href="https://www.transfernow.net/dl/20250702ArCYp9CF"
+					href="https://github.com/Prestgg1/AzLang/releases/download/azlangsetup/azlang_win_setup_0_0_2.zip"
 					download
 					class="my-4 inline-flex transform items-center justify-center rounded-lg bg-gradient-to-r from-red-600 via-blue-600 to-green-600 px-4 px-12 py-4 text-lg font-semibold text-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl"
 				>
 					<Download class="mr-3 h-6 w-6" />
 					Windows üçün Yüklə
 				</a>
-				<p class="mt-3 text-sm text-gray-500">Fayl ölçüsü: ~53MB | Versiya: v0.0.1</p>
+				<p class="mt-3 text-sm text-gray-500">Fayl ölçüsü: ~84.5MB | Versiya: v0.0.2</p>
 			</div>
 		</div>
 

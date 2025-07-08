@@ -73,7 +73,7 @@
 
 		<div class="mt-16 grid grid-cols-1 gap-8 md:grid-cols-3">
 			<div class="text-center">
-				<div class="mb-2 text-3xl font-bold text-red-600">v0.0.1</div>
+				<div class="mb-2 text-3xl font-bold text-red-600">v0.0.2</div>
 				<div class="text-gray-600">Beta Versiya</div>
 			</div>
 			<div class="text-center">
