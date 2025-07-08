@@ -81,3 +81,8 @@
 		</section>
 	</div>
 </div>
+
+<svelte:head>
+	<title>Vaxt - AzLang</title>
+	<meta name="description" content="AzLang da siyahılar" />
+</svelte:head>

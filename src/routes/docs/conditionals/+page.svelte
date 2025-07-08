@@ -88,3 +88,8 @@
 		</section>
 	</div>
 </div>
+
+<svelte:head>
+	<title>Şərtlər və Dövrlər - AzLang</title>
+	<meta name="description" content="AzLang da şərtlər və dövrlər" />
+</svelte:head>

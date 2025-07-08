@@ -65,3 +65,7 @@
 		</section>
 	</div>
 </div>
+<svelte:head>
+	<title>Obyektlər - AzLang</title>
+	<meta name="description" content="AzLang dilinin obyektlərin idarəsi" />
+</svelte:head>

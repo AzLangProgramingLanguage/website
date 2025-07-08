@@ -50,3 +50,8 @@
 		</section>
 	</div>
 </div>
+
+<svelte:head>
+	<title>Dəyişənlər və Sabitlər - AzLang</title>
+	<meta name="description" content="AzLang da dəyişənlər və sabitlər" />
+</svelte:head>

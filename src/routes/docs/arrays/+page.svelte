@@ -98,3 +98,8 @@
 		</section>
 	</div>
 </div>
+
+<svelte:head>
+	<title>Siyahılar - AzLang</title>
+	<meta name="description" content="AzLang da siyahılar" />
+</svelte:head>

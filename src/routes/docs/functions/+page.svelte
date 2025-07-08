@@ -80,3 +80,8 @@
 		</section>
 	</div>
 </div>
+
+<svelte:head>
+	<title>Funksiyalar - AzLang</title>
+	<meta name="description" content="AzLang da funksiyalar" />
+</svelte:head>

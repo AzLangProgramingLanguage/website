@@ -86,3 +86,8 @@
 		</section>
 	</div>
 </div>
+
+<svelte:head>
+	<title>Mətnlər - AzLang</title>
+	<meta name="description" content="AzLang da mətnlər və funksiyalar" />
+</svelte:head>
