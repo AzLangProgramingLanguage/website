@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { BookOpen, GraduationCap, FileText, Info, Download } from '@lucide/svelte';
+	import { BookOpen, GraduationCap, FileText, Info, Download, Presentation } from '@lucide/svelte';
 	import { onMount } from 'svelte';
 
 	let isMobileOpen = false;
@@ -34,6 +34,10 @@
 				<a href="/blogs" class="flex items-center transition-colors">
 					<FileText class="mr-2 h-4 w-4" />
 					Bloq
+				</a>
+				<a href="https://azlangpresent.netlify.app/" class="flex items-center transition-colors">
+					<Presentation class="mr-2 h-4 w-4" />
+					Slayd
 				</a>
 				<a href="/about" class="flex items-center transition-colors">
 					<Info class="mr-2 h-4 w-4" />
