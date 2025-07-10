@@ -35,7 +35,11 @@
 					<FileText class="mr-2 h-4 w-4" />
 					Bloq
 				</a>
-				<a href="https://azlangpresent.netlify.app/" class="flex items-center transition-colors">
+				<a
+					target="_blank"
+					href="https://azlangpresent.netlify.app/"
+					class="flex items-center transition-colors"
+				>
 					<Presentation class="mr-2 h-4 w-4" />
 					Slayd
 				</a>
