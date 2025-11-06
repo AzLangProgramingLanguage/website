@@ -15,7 +15,7 @@
 					&nbsp;&nbsp;&nbsp;&nbsp;yas: <span class="text-orange-600">ədəd</span><br />
 					&nbsp;&nbsp;&nbsp;&nbsp;<span class="text-blue-600">metod</span>
 					<span class="text-purple-600">qeydi</span>()<br />
-					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="text-blue-600">çap</span
+					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="text-blue-600">Çap</span
 					>(<span class="text-yellow-600">`Mən $&#123;öz.ad&#125;`</span>)
 				</code>
 			</div>
@@ -39,9 +39,9 @@
 			<h2 class="mb-4 text-2xl font-semibold text-gray-800">Xüsusiyyətlərə Müraciət</h2>
 			<div class="mb-4 rounded-lg bg-gray-100 p-4">
 				<code class="text-sm">
-					<span class="text-blue-600">çap</span>(adam.ad)
+					<span class="text-blue-600">Çap</span>(adam.ad)
 					<span class="text-gray-500">// "Prest"</span><br />
-					<span class="text-blue-600">çap</span>(adam.yas)
+					<span class="text-blue-600">Çap</span>(adam.yas)
 					<span class="text-gray-500">// 17</span><br />
 					adam.yas = <span class="text-green-600">18</span>
 					<span class="text-gray-500">// Yaş dəyişdirildi</span>

@@ -28,14 +28,14 @@
 					<span class="text-blue-600">sabit</span> a = [<span class="text-yellow-600">"Salam"</span
 					>, <span class="text-yellow-600">"Xalid"</span>,
 					<span class="text-yellow-600">"Test"</span>]<br />
-					<span class="text-blue-600">çap</span>(a[<span class="text-green-600">1</span>])
+					<span class="text-blue-600">Çap</span>(a[<span class="text-green-600">1</span>])
 					<span class="text-gray-500">// "Xalid"</span><br />
-					<span class="text-blue-600">çap</span>(a.<span class="text-purple-600">uzunluq</span>())
+					<span class="text-blue-600">Çap</span>(a.<span class="text-purple-600">uzunluq</span>())
 					<span class="text-gray-500">// 3</span><br />
-					<span class="text-blue-600">çap</span>(a.<span class="text-purple-600">axtar</span>(<span
+					<span class="text-blue-600">Çap</span>(a.<span class="text-purple-600">axtar</span>(<span
 						class="text-yellow-600">"Xalid"</span
 					>)) <span class="text-gray-500">// 1 (indeks)</span><br />
-					<span class="text-blue-600">çap</span>(a.<span class="text-purple-600">boşdur</span>())
+					<span class="text-blue-600">Çap</span>(a.<span class="text-purple-600">boşdur</span>())
 					<span class="text-gray-500">// yalan</span><br /><br />
 
 					a.<span class="text-purple-600">əlavə_et</span>(<span class="text-yellow-600">"Yeni"</span
@@ -75,21 +75,21 @@
 			<h2 class="mb-4 text-2xl font-semibold text-gray-800">Daxili Funksiyalar</h2>
 			<div class="mb-4 rounded-lg bg-gray-100 p-4">
 				<code class="text-sm">
-					<span class="text-blue-600">çap</span>(<span class="text-purple-600">cəm</span>([<span
+					<span class="text-blue-600">Çap</span>(<span class="text-purple-600">cəm</span>([<span
 						class="text-green-600">1</span
 					>,<span class="text-green-600">2</span>,<span class="text-green-600">3</span>,<span
 						class="text-green-600">4</span
 					>])) <span class="text-gray-500">// 10</span><br />
-					<span class="text-blue-600">çap</span>(<span class="text-purple-600">maksimum</span
+					<span class="text-blue-600">Çap</span>(<span class="text-purple-600">maksimum</span
 					>([<span class="text-green-600">5</span>,<span class="text-green-600">2</span>,<span
 						class="text-green-600">8</span
 					>,<span class="text-green-600">1</span>])) <span class="text-gray-500">// 8</span><br />
-					<span class="text-blue-600">çap</span>(<span class="text-purple-600">minimum</span>([<span
+					<span class="text-blue-600">Çap</span>(<span class="text-purple-600">minimum</span>([<span
 						class="text-green-600">5</span
 					>,<span class="text-green-600">2</span>,<span class="text-green-600">8</span>,<span
 						class="text-green-600">1</span
 					>])) <span class="text-gray-500">// 1</span><br />
-					<span class="text-blue-600">çap</span>(<span class="text-purple-600">ortalama</span
+					<span class="text-blue-600">Çap</span>(<span class="text-purple-600">ortalama</span
 					>([<span class="text-green-600">2</span>,<span class="text-green-600">4</span>,<span
 						class="text-green-600">6</span
 					>])) <span class="text-gray-500">// 4</span>

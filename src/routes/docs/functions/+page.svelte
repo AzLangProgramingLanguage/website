@@ -11,7 +11,7 @@
 				<code class="text-sm">
 					<span class="text-blue-600">funksiya</span>
 					<span class="text-purple-600">salam</span>()<br />
-					&nbsp;&nbsp;&nbsp;&nbsp;<span class="text-blue-600">çap</span>(<span
+					&nbsp;&nbsp;&nbsp;&nbsp;<span class="text-blue-600">Çap</span>(<span
 						class="text-yellow-600">"Salam"</span
 					>)<br />
 					&nbsp;&nbsp;&nbsp;&nbsp;<span class="text-blue-600">qaytar</span>
@@ -59,7 +59,7 @@
 					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="text-blue-600">qaytar</span>
 					<span class="text-green-600">0</span><br /><br />
 
-					<span class="text-blue-600">çap</span>(<span class="text-purple-600">hesabla</span>(<span
+					<span class="text-blue-600">Çap</span>(<span class="text-purple-600">hesabla</span>(<span
 						class="text-green-600">10</span
 					>, <span class="text-green-600">5</span>, <span class="text-yellow-600">"toplam"</span>))
 					<span class="text-gray-500">// 15</span>

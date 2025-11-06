@@ -10,17 +10,17 @@
 			<div class="mb-4 rounded-lg bg-gray-100 p-4">
 				<code class="text-sm">
 					<span class="text-blue-600">sabit</span> b =
-					<span class="text-purple-600">vaxt_al</span>()<br />
+					<span class="text-purple-600">VaxtAl</span>()<br />
 					<span class="text-gray-500">// Bəzi əməliyyatlar</span><br />
 					<span class="text-blue-600">sabit</span> c =
-					<span class="text-purple-600">vaxt_al</span>()<br />
-					<span class="text-blue-600">çap</span>(<span class="text-yellow-600"
+					<span class="text-purple-600">VaxtAl</span>()<br />
+					<span class="text-blue-600">Çap</span>(<span class="text-yellow-600"
 						>`$&#123;c-b&#125;ms vaxt getdi`</span
 					>)
 				</code>
 			</div>
 			<p class="text-gray-700">
-				<strong class="text-purple-600">vaxt_al</strong> funksiyası əməliyyatların icra müddətini ölçmək
+				<strong class="text-purple-600">VaxtAl</strong> funksiyası əməliyyatların icra müddətini ölçmək
 				üçün istifadə edilir.
 			</p>
 		</section>
@@ -29,17 +29,17 @@
 			<h2 class="mb-4 text-2xl font-semibold text-gray-800">Giriş və Çıxış</h2>
 			<div class="mb-4 rounded-lg bg-gray-100 p-4">
 				<code class="text-sm">
-					<span class="text-blue-600">çap</span>(<span class="text-yellow-600">"Salam Dünya"</span
+					<span class="text-blue-600">Çap</span>(<span class="text-yellow-600">"Salam Dünya"</span
 					>)<br />
 					<span class="text-blue-600">sabit</span> ad =
-					<span class="text-purple-600">giriş</span>(<span class="text-yellow-600"
+					<span class="text-purple-600">Giriş</span>(<span class="text-yellow-600"
 						>"Adınızı girin."</span
 					>)<br />
 					<span class="text-blue-600">sabit</span> yas =
-					<span class="text-purple-600">Ədəd</span>(<span class="text-purple-600">giriş</span>(<span
+					<span class="text-purple-600">Ədəd</span>(<span class="text-purple-600">Giriş</span>(<span
 						class="text-yellow-600">"Yaşınızı girin."</span
 					>))<br />
-					<span class="text-blue-600">çap</span>(<span class="text-yellow-600"
+					<span class="text-blue-600">Çap</span>(<span class="text-yellow-600"
 						>`Mən $&#123;ad&#125; $&#123;yas&#125; yaşındayam`</span
 					>)
 				</code>
@@ -47,7 +47,7 @@
 			<div class="space-y-2">
 				<p class="text-gray-700"><strong class="text-blue-600">çap</strong> - mətn çıxışı</p>
 				<p class="text-gray-700">
-					<strong class="text-purple-600">giriş</strong> - istifadəçidən mətn daxil etməyi tələb edir
+					<strong class="text-purple-600">Giriş</strong> - istifadəçidən mətn daxil etməyi tələb edir
 				</p>
 				<p class="text-gray-700">
 					<strong class="text-purple-600">Ədəd</strong> - mətni rəqəmə çevirir
@@ -84,5 +84,5 @@
 
 <svelte:head>
 	<title>Vaxt - AzLang</title>
-	<meta name="description" content="AzLang da siyahılar" />
+	<meta name="description" content="AzLang da vaxt idarəsi" />
 </svelte:head>

@@ -24,27 +24,27 @@
 				<code class="text-sm">
 					<span class="text-blue-600">sabit</span> mətn =
 					<span class="text-yellow-600">"Salam Dünya"</span><br />
-					<span class="text-blue-600">çap</span>(mətn.<span class="text-purple-600">böyüt</span>())
+					<span class="text-blue-600">Çap</span>(mətn.<span class="text-purple-600">böyüt</span>())
 					<span class="text-gray-500">// "SALAM DÜNYA"</span><br />
-					<span class="text-blue-600">çap</span>(mətn.<span class="text-purple-600">kiçilt</span>())
+					<span class="text-blue-600">Çap</span>(mətn.<span class="text-purple-600">kiçilt</span>())
 					<span class="text-gray-500">// "salam dünya"</span><br />
-					<span class="text-blue-600">çap</span>(mətn.<span class="text-purple-600">uzunluq</span
+					<span class="text-blue-600">Çap</span>(mətn.<span class="text-purple-600">uzunluq</span
 					>()) <span class="text-gray-500">// 11</span><br />
-					<span class="text-blue-600">çap</span>(mətn.<span class="text-purple-600"
+					<span class="text-blue-600">Çap</span>(mətn.<span class="text-purple-600"
 						>kənar_təmizlə</span
 					>()) <span class="text-gray-500">// Boşluqları təmizlə</span><br />
-					<span class="text-blue-600">çap</span>(mətn.<span class="text-purple-600">əvəzlə</span
+					<span class="text-blue-600">Çap</span>(mətn.<span class="text-purple-600">əvəzlə</span
 					>(<span class="text-yellow-600">"Salam"</span>,
 					<span class="text-yellow-600">"Xoş"</span>))
 					<span class="text-gray-500">// "Xoş Dünya"</span><br />
-					<span class="text-blue-600">çap</span>(mətn.<span class="text-purple-600">kəs</span>(<span
+					<span class="text-blue-600">Çap</span>(mətn.<span class="text-purple-600">kəs</span>(<span
 						class="text-green-600">0</span
 					>, <span class="text-green-600">5</span>))
 					<span class="text-gray-500">// "Salam"</span><br />
-					<span class="text-blue-600">çap</span>(mətn.<span class="text-purple-600">böl</span>(<span
+					<span class="text-blue-600">Çap</span>(mətn.<span class="text-purple-600">böl</span>(<span
 						class="text-yellow-600">" "</span
 					>)) <span class="text-gray-500">// ["Salam", "Dünya"]</span><br />
-					<span class="text-blue-600">çap</span>(<span class="text-purple-600">birləşdir</span
+					<span class="text-blue-600">Çap</span>(<span class="text-purple-600">birləşdir</span
 					>([<span class="text-yellow-600">"Salam"</span>,
 					<span class="text-yellow-600">"Dünya"</span>], <span class="text-yellow-600">" "</span>))
 					<span class="text-gray-500">// "Salam Dünya"</span>
@@ -78,7 +78,7 @@
 					<span class="text-yellow-600">"Əli"</span><br />
 					<span class="text-blue-600">sabit</span> yas = <span class="text-green-600">25</span><br
 					/>
-					<span class="text-blue-600">çap</span>(<span class="text-yellow-600"
+					<span class="text-blue-600">Çap</span>(<span class="text-yellow-600"
 						>`Mən $&#123;ad&#125;, $&#123;yas&#125; yaşındayam`</span
 					>)
 				</code>

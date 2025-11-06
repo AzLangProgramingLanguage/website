@@ -33,7 +33,7 @@
 			<h2 class="mb-4 text-2xl font-semibold text-gray-800">İlk Proqram</h2>
 			<div class="rounded-lg bg-gray-100 p-4">
 				<code class="text-sm">
-					<span class="text-blue-600">çap</span>
+					<span class="text-blue-600">Çap</span>
 					(<span class="text-yellow-600">"Salam Dünya"</span>)
 				</code>
 			</div>
