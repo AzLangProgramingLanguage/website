@@ -8,11 +8,6 @@
 </script>
 
 <div class="min-h-screen bg-gradient-to-br from-red-50 via-white to-green-50">
-	<button
-		on:click={() => {
-			a++;
-		}}>{a}</button
-	>
 	<Hero />
 	<Features />
 	<CodeExample />
