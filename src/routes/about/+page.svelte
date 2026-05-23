@@ -1,4 +1,9 @@
+<script>
+	import CreatedDate from "../../components/CreatedDate.svelte";
+
+</script>
 <div class="min-h-screen bg-gradient-to-br from-red-50 via-blue-50 to-green-50">
+<CreatedDate/>
 	<div class="mx-auto max-w-4xl px-6 py-16">
 		<div class="text-center">
 			<h1
