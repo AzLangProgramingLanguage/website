@@ -18,7 +18,7 @@
 
 			<div class="text-center">
 				<a
-					href="https://github.com/Prestgg1/AzLang/releases/download/azlangsetup/azlang_win_setup_0_0_2.zip"
+					href="https://github.com/AzLangProgramingLanguage/AzLang/releases"
 					download
 					class="my-4 inline-flex items-center justify-center rounded-lg bg-gradient-to-r from-red-600 via-blue-600 to-green-600 px-12 py-4 text-lg font-semibold text-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl"
 				>
