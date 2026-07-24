@@ -55,7 +55,7 @@
 
 			<a
 				target="_blank"
-				href="https://github.com/Prestgg1/AzLang"
+				href="https://github.com/AzLangProgramingLanguage/AzLang"
 				class="flex transform cursor-pointer items-center rounded-md border-2 border-green-500 px-8 py-2 text-lg font-semibold text-green-600 shadow-lg transition-all duration-300 hover:scale-105 hover:bg-green-50 hover:shadow-xl"
 			>
 				<Github class="mr-2 h-5 w-5" />

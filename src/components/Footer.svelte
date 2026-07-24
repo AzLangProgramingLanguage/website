@@ -17,7 +17,7 @@
 				</p>
 				<div class="flex gap-4">
 					<a
-						href="https://github.com/Prestgg1/AzLang.git"
+						href="https://github.com/AzLangProgramingLanguage/AzLang.git"
 						target="_blank"
 						rel="noopener noreferrer"
 						class="rounded-md p-2 transition hover:bg-white/20"
@@ -63,7 +63,7 @@
 					<!-- 		<li><a href="#" class="transition-colors hover:text-white">Forum</a></li> -->
 					<li>
 						<a
-							href="https://github.com/Prestgg1/AzLang.git"
+							href="https://github.com/AzLangProgramingLanguage/AzLang.git"
 							target="_blank"
 							rel="noopener noreferrer"
 							class="transition-colors hover:text-white">GitHub</a
